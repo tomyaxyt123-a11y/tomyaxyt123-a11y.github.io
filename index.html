@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tomás Montoya Bolívar | Portafolio</title>
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/1157/1157109.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <style>
+        .timeline-item {
+            padding: 1.5rem;
+            border-left: 3px solid var(--primary-color);
+            margin-bottom: 1.5rem;
+            background: var(--surface-color);
+            border-radius: 0 15px 15px 0;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .project-img {
+            height: 200px;
+            object-fit: cover;
+            border-bottom: 1px solid rgba(168, 85, 247, 0.2);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero-wrapper">
+        <div class="parallax-bg"></div>
+        <div class="container hero-content">
+            <div class="profile-img-container" style="width: 180px; height: 180px;">
+                <!-- Foto de perfil de Tomás -->
+                <img src="assets/imagenes/Tomas Montoya.jpeg" alt="Tomás Montoya Bolívar" class="profile-img"
+                    onerror="this.src='https://images.unsplash.com/photo-1568602471122-7832951cc4c5?q=80&w=400&auto=format&fit=crop'">
+            </div>
+            <h1 class="hero-title mt-3">Hola, soy Tomás Montoya Bolívar</h1>
+            <h2 class="hero-subtitle">Estudiante de Ingeniería Informática | En constante aprendizaje en el mundo del
+                desarrollo web</h2>
+            <p class="hero-text mb-4 mt-3 text-start px-md-4">
+                Soy un joven emprendedor de 7mo semestre en la <strong>Corporación Universitaria Unilasallista</strong>.
+                Me considero una persona tranquila, pero sumamente enfocada cuando "me pongo las pilas". Soy activo,
+                participativo, muy educado y formal. Disfruto aprender cada día más sobre tecnología y aportar valor a
+                los equipos en los que trabajo.
+            </p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="#proyectos" class="btn btn-primary-custom">Mis Proyectos</a>
+                <a href="#experiencia" class="btn btn-outline-light"
+                    style="border-radius: 10px; padding: 0.8rem 2rem; font-weight: 600;">Mi Experiencia</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Educación y Experiencia -->
+    <section id="experiencia" class="section-padding">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Educación -->
+                <div class="col-lg-6">
+                    <h2 class="section-title text-start mb-5" style="left: 0; transform: none;">Estudios Realizados</h2>
+                    <div class="timeline-item">
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="bi bi-mortarboard-fill fs-4 text-purple me-3"></i>
+                            <h4 class="mb-0 text-white">Bachiller Académico (2022)</h4>
+                        </div>
+                        <p class="text-secondary mb-0"><strong>Institución Educativa Orlando Velásquez Arango</strong>
+                        </p>
+                        <p class="text-secondary small mt-2"><span
+                                class="badge bg-primary bg-opacity-25 text-purple border border-purple">Mejor Bachiller
+                                del Año</span></p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="bi bi-laptop fs-4 text-purple me-3"></i>
+                            <h4 class="mb-0 text-white">Ingeniería Informática</h4>
+                        </div>
+                        <p class="text-secondary mb-0"><strong>Corporación Universitaria Unilasallista</strong></p>
+                        <p class="text-secondary small mt-1">Estudiante activo cursando el 7mo semestre.</p>
+                    </div>
+                </div>
+
+                <!-- Experiencia Laboral -->
+                <div class="col-lg-6">
+                    <h2 class="section-title text-start mb-5" style="left: 0; transform: none;">Experiencia Laboral</h2>
+                    <div class="timeline-item border-start border-3 border-info">
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="bi bi-briefcase-fill fs-4 text-info me-3"></i>
+                            <h4 class="mb-0 text-white">Auxiliar Frontend</h4>
+                        </div>
+                        <p class="text-secondary mb-1"><strong>Noah Technology Solutions</strong></p>
+                        <p class="text-secondary small">
+                            Actualmente me encuentro aportando como auxiliar en el área de desarrollo Frontend,
+                            colaborando en proyectos reales, mejorando mis habilidades prácticas y trabajando en equipo
+                            para entregar soluciones de software de calidad.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="proyectos" class="section-padding" style="background-color: var(--surface-color);">
+        <div class="container">
+            <h2 class="section-title">Mis Proyectos</h2>
+            <p class="text-center text-secondary mb-5 max-w-75 mx-auto">He tenido la oportunidad de aplicar mis
+                conocimientos en proyectos académicos y personales orientados a resolver problemas reales, automatizar
+                inventarios y optimizar ventas.</p>
+
+            <div class="row g-4 mt-4">
+                <!-- Proyecto Lavadero (Propio) -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card custom-card p-0">
+                        <img src="assets/imagenes/lavadero.jpeg" class="card-img-top project-img" alt="Sistema Lavadero"
+                            onerror="this.src='https://images.unsplash.com/photo-1601362840469-51e4d8d58785?q=80&w=800&auto=format&fit=crop'">
+                        <div class="card-body p-4">
+                            <div class="mb-3">
+                                <span class="badge rounded-pill badge-custom">Emprendimiento Propio</span>
+                                <span
+                                    class="badge rounded-pill bg-primary bg-opacity-25 text-purple border border-purple">Full-Stack</span>
+                            </div>
+                            <h3 class="card-title text-white">Gestión de Lavadero</h3>
+                            <p class="card-text text-secondary">
+                                Plataforma web propia diseñada para mi emprendimiento. Permite reducir el tiempo al
+                                momento de liquidar, guardar turnos de lavado, y mantener una claridad de precios hacia
+                                los clientes para una gestión transparente.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyecto Almagest -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card custom-card p-0">
+                        <img src="assets/imagenes/almagest.jpeg" class="card-img-top project-img" alt="Almagest Sistema"
+                            onerror="this.src='https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=800&auto=format&fit=crop'">
+                        <div class="card-body p-4">
+                            <div class="mb-3">
+                                <span class="badge rounded-pill badge-custom">Sistema de Inventario</span>
+                                <span
+                                    class="badge rounded-pill bg-primary bg-opacity-25 text-purple border border-purple">Ventas</span>
+                            </div>
+                            <h3 class="card-title text-white">Almagest</h3>
+                            <p class="card-text text-secondary">
+                                Sistema de ventas e inventario para un almacén de ropa. El objetivo principal de este
+                                desarrollo fue automatizar y agilizar los procesos de inventario para el negocio
+                                familiar de un compañero, ahorrando valioso tiempo operativo.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyecto Supermercado (ABP) -->
+                <div class="col-lg-4 col-md-6 offset-md-3 offset-lg-0">
+                    <div class="card custom-card p-0">
+                        <img src="assets/imagenes/supermercado.jpg" class="card-img-top project-img"
+                            alt="App Supermercado"
+                            onerror="this.src='https://images.unsplash.com/photo-1578916171728-46686eac8d58?q=80&w=800&auto=format&fit=crop'">
+                        <div class="card-body p-4">
+                            <div class="mb-3">
+                                <span class="badge rounded-pill badge-custom">Proyecto ABP</span>
+                                <span
+                                    class="badge rounded-pill bg-primary bg-opacity-25 text-purple border border-purple">Gestión</span>
+                            </div>
+                            <h3 class="card-title text-white">App Supermercado</h3>
+                            <p class="card-text text-secondary">
+                                Aplicación desarrollada para gestionar un supermercado (basado en una experiencia
+                                laboral anterior). El sistema permite administrar inventarios, visualizar productos,
+                                manejar precios y controlar los flujos principales del local.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Intereses -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Intereses y Resumen -->
+                <div class="col-lg-5 mb-5 mb-lg-0">
+                    <h2 class="section-title text-start mb-4" style="left: 0; transform: none;">Habilidades e Intereses
+                    </h2>
+                    <p class="text-secondary mb-4">
+                        A lo largo de mi carrera y experiencia, he tocado diferentes tecnologías. Aunque me considero
+                        una persona <strong>en constante aprendizaje</strong> y no pretendo saberlo todo al 100%, me
+                        apasiona resolver problemas y seguir mejorando mis bases lógicas y técnicas.
+                    </p>
+
+                    <div class="integration-box p-4 mt-4" style="border-radius: 15px;">
+                        <h4 class="text-white mb-3"><i class="bi bi-star-fill text-purple me-2"></i> Áreas de Interés
+                        </h4>
+                        <ul class="list-unstyled text-secondary mb-0">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-purple me-2"></i> Desarrollo Web
+                                Full Stack</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-purple me-2"></i> Product Owner</li>
+                            <li class="mb-0"><i class="bi bi-check-circle-fill text-purple me-2"></i> Innovación y
+                                Emprendimiento</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Skills Grid -->
+                <div class="col-lg-6 offset-lg-1">
+                    <div class="row g-3">
+                        <div class="col-4">
+                            <div class="skill-icon-wrapper">
+                                <i class="bi bi-filetype-py"></i>
+                                <span>Python</span>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="skill-icon-wrapper">
+                                <i class="bi bi-filetype-cs"></i>
+                                <span>C#</span>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="skill-icon-wrapper">
+                                <i class="bi bi-database-fill"></i>
+                                <span>Bases de Datos</span>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="skill-icon-wrapper">
+                                <i class="bi bi-layers-fill"></i>
+                                <span>Full Stack</span>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="skill-icon-wrapper">
+                                <i class="bi bi-filetype-html"></i>
+                                <span>Frontend</span>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="skill-icon-wrapper">
+                                <i class="bi bi-braces"></i>
+                                <span>Lógica</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <h4 class="text-white mb-4">Tomás Montoya Bolívar</h4>
+            <div class="d-flex justify-content-center gap-4 mb-3">
+                <a href="https://github.com/TomasMontoya" target="_blank"
+                    class="text-secondary fs-4 text-decoration-none skill-icon-wrapper p-2"
+                    style="aspect-ratio: auto; border-radius: 50%; width: 50px; height: 50px;"><i
+                        class="bi bi-github mb-0"></i></a>
+                <a href="https://wa.me/573168167603" target="_blank"
+                    class="text-secondary fs-4 text-decoration-none skill-icon-wrapper p-2"
+                    style="aspect-ratio: auto; border-radius: 50%; width: 50px; height: 50px;"><i
+                        class="bi bi-whatsapp mb-0"></i></a>
+                <a href="mailto:tomyaxyt123@gmail.com"
+                    class="text-secondary fs-4 text-decoration-none skill-icon-wrapper p-2"
+                    style="aspect-ratio: auto; border-radius: 50%; width: 50px; height: 50px;"><i
+                        class="bi bi-envelope-fill mb-0"></i></a>
+            </div>
+            <p class="mb-0 mt-4">© 2026 Portafolio Técnico. Estudiante Unilasallista.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/app.js"></script>
+</body>
+
+</html>
